@@ -10,5 +10,6 @@
 * Improved date time support for Spark Plugins (compatibility with Apache Pig formats, and moved Date Column Format string to use the Joda time rather than sql.java time libraries like the rest of Alpine)
 * Introduced support for multiple schema and table drop down parameters
 * PFA export for models 
+* Upgraded to Spark 1.6
 
 
