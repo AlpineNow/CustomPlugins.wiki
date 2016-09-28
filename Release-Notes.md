@@ -7,7 +7,6 @@
 * Added support to retrieve schema from step run results for operators with partial design time schema
 * Exposed useful `VisualModel` objects. In particular `TabularVisualModel`, enabling developers to create a tabular visualization not linked to a dataset
 * Created an `OperatorFailedException` that can be used to fail the operator and avoid the automatic Spark retry
-* Improved date time support for Spark custom operators (compatibility with Apache Pig formats, and moved Date Column Format string to use the Joda time rather than `sql.java` time libraries like the rest of Alpine)
 * Introduced support for multiple schema and table drop-down parameters
 * PFA export for models 
 * Upgraded to Spark 1.6
